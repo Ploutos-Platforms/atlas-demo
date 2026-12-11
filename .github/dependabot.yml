@@ -1,0 +1,14 @@
+# Place at .github/dependabot.yml — weekly update PRs for pinned actions/deps.
+# Hardening Wave 4B (Dec 10, 2026). Free on public repos.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
